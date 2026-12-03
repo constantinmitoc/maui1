@@ -2,11 +2,8 @@
   <Project Path="ControlsBasics/ControlsBasics.csproj">
     <Deploy Solution="Debug|*" />
   </Project>
-<<<<<<< HEAD
   <Project Path="Ex01/Ex01.csproj" Id="67506e3c-80fb-48c9-9163-14190c615321">
     <Deploy Solution="Debug|*" />
   </Project>
   <Project Path="Ex02/Ex02.csproj" Id="47506e98-53b8-45a0-ac66-392d1cb4ca41" />
-=======
->>>>>>> 10cf976c1630a236997b12e913c47d76a63a0402
 </Solution>
