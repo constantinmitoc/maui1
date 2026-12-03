@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ControlsBasics/ControlsBasics.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

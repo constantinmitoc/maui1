@@ -1,0 +1,68 @@
+﻿<ContentPage 
+    x:Class="ControlsBasics.MainPage"
+    Title="Prova de controls"
+    >
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label 
+                Text="Nom del client" 
+                Margin="0,30,0,0"
+                />
+            <Entry 
+                x:Name="txtNom"
+                Placeholder="Escriu aqui el teu nom"
+                FontSize="24"
+                />
+            <HorizontalStackLayout>
+                <CheckBox
+                    x:Name="chkFormatgeExtra"
+                    VerticalOptions="Center"
+                    />
+                <Label 
+                    Text="Formatge extra"
+                    VerticalOptions="Center"
+                    />
+            </HorizontalStackLayout>
+            <HorizontalStackLayout>
+                <Label 
+                    Text="A domicili"
+                    VerticalOptions="Center"
+                    />
+                <Switch
+                    x:Name="swtFormatgeExtra"
+                    VerticalOptions="Center"
+                    Margin="24,0,0,0"
+                    />
+            </HorizontalStackLayout>
+            <Label 
+                Text="Quantitat"
+                />
+            <Slider 
+                x:Name="sldQuantitat"
+                Maximum="10"
+                Minimum="1"
+                />
+            <Picker 
+                x:Name="pckMida"
+                Title="Mida de la pizza"
+                >
+                <Picker.Items>
+                    <x:String>Petita</x:String>
+                    <x:String>Mitjana</x:String>
+                    <x:String>Gran</x:String>
+                </Picker.Items>
+            </Picker>
+            <Button 
+                x:Name="btnComanda"
+                Text="Calcula la comanda"
+                />
+            <Label 
+                x:Name="lblResultat"
+                />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
