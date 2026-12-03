@@ -1,0 +1,22 @@
+﻿<ContentPage 
+    x:Class="Ex01.MainPage" 
+    Title="Llum">
+
+    <VerticalStackLayout>
+        <Label 
+            x:Name="lblText"
+            Margin="0,20,0,0" 
+            Text="La llum està apagada" 
+            HorizontalOptions="Center" 
+            FontSize="20"
+            />
+        <Button 
+            x:Name="btnApaga"
+            Text="Encen" 
+            WidthRequest="300"
+            Margin="0,20,0,0"
+            Clicked="btnApaga_Clicked"
+            />
+    </VerticalStackLayout>
+
+</ContentPage>

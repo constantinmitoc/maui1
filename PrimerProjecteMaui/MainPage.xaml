@@ -1,0 +1,26 @@
+﻿<ContentPage 
+    x:Class="PrimerProjecteMAUI.MainPage" 
+    Title="Aquest es el titol" 
+    BackgroundColor="#381d2a"
+    Padding="16"
+    >
+    <VerticalStackLayout Padding="16" Margin="16" Background="#e9e3b4">
+
+        <Label 
+            x:Name="lblMissatge"
+            Text="Encara no m'has saludat"  
+            FontSize="32"
+            />
+
+        <Label
+            Text="Per cert, jo soc i despres penso"
+            />
+
+        <Button
+            x:Name="btnSaluda"
+            Text="Saluda!"
+            Clicked="btnSaluda_Clicked"
+            />
+
+    </VerticalStackLayout>
+</ContentPage>
