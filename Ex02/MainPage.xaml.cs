@@ -2,23 +2,36 @@
 {
     public partial class MainPage : ContentPage
     {
-        int count = 0;
-
         public MainPage()
         {
             InitializeComponent();
         }
 
-        private void OnCounterClicked(object? sender, EventArgs e)
+        int contador = 0;
+        private void btnSumar1_Clicked(object? sender, EventArgs e)
         {
-            count++;
+            contador++;
+            lblNumero.Text = Convert.ToString(contador);
+        }
 
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
+        private void btnRestar1_Clicked(object? sender, EventArgs e)
+        {
+            if (contador - 1 <= 0)
+            {
+                contador = 0;
+                lblNumero.Text = Convert.ToString(contador);
+            }
             else
-                CounterBtn.Text = $"Clicked {count} times";
+            {
+                contador--;
+                lblNumero.Text = Convert.ToString(contador);
+            }
+        }
 
-            SemanticScreenReader.Announce(CounterBtn.Text);
+        private void btnReset_Clicked(object? sender, EventArgs e)
+        {
+            contador = 0;
+            lblNumero.Text = Convert.ToString(contador);
         }
     }
 }

@@ -4,7 +4,7 @@
     Title="Ex02">
 
     <ShellContent
-        Title="Home"
+        Title="Ex02"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 
